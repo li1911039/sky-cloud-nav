@@ -108,7 +108,7 @@ const LINKS = [
     note: "资源合集 · 一键转存",
     color: "#918DFF",
     color2: "#2B23B5",
-    url: "https://pan.baidu.com/s/1__Un6aNLSHvbchMsINOVfQ?pwd=2pq9",
+    url: "https://pan.baidu.com/s/1DAv1LJggt7fvqb0iJpg5tg?pwd=z26m",
   },
 ];
 
