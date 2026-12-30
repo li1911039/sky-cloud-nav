@@ -60,7 +60,7 @@ const REWARD = {
   name: "一对一包教会",
   num: "收费 10 元 · 包教包会，学会为止",
   qr: "assets/reward-qr.png",
-  contact: "https://qm.qq.com/q/DWyOdkBeKI",
+  contact: "https://qm.qq.com/q/axnX03khEs",
   contactLabel: "付款后点这里加我 QQ",
   tip: "保存图片扫码付款 10 元 · 付款后点下方按钮加我，一对一教会",
 };
